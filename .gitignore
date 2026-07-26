@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+node_modules/
+.streamlit/
+dist/
+*.db
+*.sqlite3
+.vscode/
